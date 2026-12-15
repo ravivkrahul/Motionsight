@@ -1,0 +1,13 @@
+# Python 3.10 - 3.13. Tested with: numpy 2.x, pandas 2.x / 3.x, scikit-learn 1.5+, torch 2.x (CPU is enough)
+numpy
+pandas
+pyarrow          # reads the AV2 .feather files and writes .parquet
+scipy
+scikit-learn
+opencv-python
+torch
+torchvision
+matplotlib
+joblib
+# optional, only for step10_detect_track.py (experimental detector + tracker):
+# ultralytics
